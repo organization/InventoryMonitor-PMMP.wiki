@@ -1,42 +1,36 @@
-# <img src="https://github.com/PresentKim/MakePluginPlus-PMMP/blob/master/assets/icon/index.svg" height="50" width="50"> MakePluginPlus  
-__A plugin for [PMMP](https://pmmp.io) :: Make plugin with more option__  
+# <img src="https://github.com/PresentKim/InventoryMonitor-PMMP/blob/master/assets/icon/index.svg" height="50" width="50"> InventoryMonitor  
+__A plugin for [PMMP](https://pmmp.io) :: Monitoring player inventory!__  
   
-[![license](https://img.shields.io/github/license/PresentKim/MakePluginPlus-PMMP.svg?label=License)](./LICENSE)
-[![release](https://img.shields.io/github/release/PresentKim/MakePluginPlus-PMMP.svg?label=Release)](../../releases/latest)
-[![download](https://img.shields.io/github/downloads/PresentKim/MakePluginPlus-PMMP/total.svg?label=Download)](../../releases/latest)
-
+[![license](https://img.shields.io/github/license/PresentKim/InventoryMonitor-PMMP.svg?label=License)](./LICENSE)
+[![release](https://img.shields.io/github/release/PresentKim/InventoryMonitor-PMMP.svg?label=Release)](../../releases/latest)
+[![download](https://img.shields.io/github/downloads/PresentKim/InventoryMonitor-PMMP/total.svg?label=Download)](../../releases/latest)
+ 
 ## What is this?   
-Make plugin plus is plugin that build phar file of source plugin like `DevTools:makeplugin`.  
-And support more build option than `DevTools:makeplugin`.  
+Inventory monitor is plugin that monitoring player inventory
+  
+You can see player inventory and modify too.  
+Inventory monitor will be sync with player inventory.  
   
   
 ## Features  
-- [x] Add more option on make plugin  
-  - [x] Option of code  
-    - [x] Code optimize  
-    - [x] Rename local variable to shortest  
-    - [x] Remove comments  
-    - [x] Remove whitespaces  
-  - [x] Option of build file (.phar file)  
-    - [x] Skip metadata  
-    - [x] Skip stub  
-    - [x] Include minimal files  
-      - `plugin.yml`
-      - `src/`
-      - `resources/`
-    - [x] Compress build file  
-    - [x] Configure the build file name  
+- [x] See player's inventory with real-time sync  
+- [x] Modify inventory in sync inventory  
+	- [x] with armor inventory  
+	- [x] with cursor inventory  
 - [x] Support configurable things  
+- [x] Check that the plugin is not latest version  
+  - [x] If not latest version, show latest release download url  
   
   
 ## Configurable things  
-- [x] Configure the build file name  
-  - [x] in `lang/eng.ini` file  
 - [x] Configure the language for messages  
-  - [x] in `lang/eng.ini` file  
+  - [x] in `{SELECTED LANG}/lang.ini` file  
+  - [x] Select language in `config.yml` file  
 - [x] Configure the command (include subcommands)  
-  - [x] in `lang/eng.ini` file  
-- [x] Configure the make plugin option
+  - [x] in `config.yml` file  
+- [x] Configure the permission of command  
+  - [x] in `config.yml` file  
+- [x] Configure the whether the update is check (default "false")
   - [x] in `config.yml` file  
   
 The configuration files is created when the plugin is enabled.  
@@ -44,15 +38,10 @@ The configuration files is loaded  when the plugin is enabled.
   
   
 ## Command  
-Main command : `/makepluginplus <plugin name>`  
-  - Type `*` in `<plugin name>`, build all folder plugins 
+Main command : `/inventorymonitor [player name]`  
   
   
 ## Permission  
-| permission         | default | description  |  
-| ------------------ | ------- | ------------ |  
-| makepluginplus.cmd | OP      | main command |  
-  
-  
-## Require plugin  
-[**DevTools**](https://github.com/pmmp/PocketMine-DevTools)  
+| permission                  | default | description  |  
+| --------------------------- | ------- | ------------ |  
+| inventorymonitor.cmd        | OP      | main command |  
