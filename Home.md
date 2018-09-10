@@ -1,4 +1,4 @@
-# <img src="https://github.com/PresentKim/InventoryMonitor-PMMP/blob/master/assets/icon/index.svg" height="50" width="50"> InventoryMonitor  
+# <img src="https://rawgit.com/PresentKim/SVG-files/master/plugin-icons/inventorymonitor.svg" height="50" width="50"> InventoryMonitor  
 __A plugin for [PMMP](https://pmmp.io) :: Monitoring player inventory!__  
   
 [![license](https://img.shields.io/github/license/PresentKim/InventoryMonitor-PMMP.svg?label=License)](./LICENSE)
